@@ -1,0 +1,150 @@
+
+/* HEADER */
+
+.app-header {
+  height: 76px;
+  width: 100%;
+  padding: 0 30px;
+  box-sizing: border-box;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eaecf4;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* SEARCH BAR */
+
+.header-search {
+  width: 340px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  background: #f4f5fc;
+  border: 1px solid #eaecf4;
+  border-radius: 9px;
+  color: #8491ab;
+}
+
+.header-search:focus-within {
+  border-color: #6556e8;
+  box-shadow: 0 0 0 3px rgba(101, 86, 232, 0.08);
+}
+
+.header-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #17213f;
+}
+
+.header-search input::placeholder {
+  color: #9aa4b8;
+}
+
+/* RIGHT SIDE */
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* NOTIFICATIONS */
+
+.header-notification {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 9px;
+  background: #f4f5fc;
+  color: #59647d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.header-notification:hover {
+  background: #efedff;
+  color: #6556e8;
+}
+
+.notification-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ed5757;
+  border: 2px solid white;
+  border-radius: 50%;
+  top: 8px;
+  right: 9px;
+}
+
+/* ADMIN PROFILE */
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: #6556e8;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.profile-info h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: #17213f;
+}
+
+.profile-info p {
+  margin: 0;
+  font-size: 11px;
+  color: #8491ab;
+}
+
+.profile-arrow {
+  color: #8491ab;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .app-header {
+    padding: 0 14px;
+    height: 65px;
+  }
+
+  .header-search {
+    width: 45%;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .profile-info,
+  .profile-arrow {
+    display: none;
+  }
+}
